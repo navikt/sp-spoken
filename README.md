@@ -7,6 +7,8 @@ Du må være logget inn på NAV-kontoen din, og være medlem av TBD-teamet for �
 
 Inntil videre er Spoken kun i test.
 
+Imaget heter `sp-spoken` som repoet, men Nais-applikasjonen heter av historiske grunner `spoken` og ikke `sp-spoken`.
+
 ## Input
 
 Her setter bare fantasien begrensninger.
